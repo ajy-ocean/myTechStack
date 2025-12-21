@@ -22,12 +22,31 @@ Technologies used to build responsive, interactive, and scalable user interfaces
 
 ### Frontend Frameworks & Libraries
 - **React.js** – Component-based library for building dynamic UIs.
+- **Next.js** – React framework for server-side rendering, static sites, and full-stack apps 
 - **Angular** – Full-featured framework for enterprise-scale applications.
 - **Vue.js** – Progressive framework for reactive interfaces.
 
 ### Build Tools & Language Enhancements
 - **TypeScript** – Superset of JavaScript providing static typing.
 - **Webpack** – Module bundler for optimizing and packaging frontend assets.
+
+---
+
+## 📱 Mobile Application Development
+Technologies for building high-performance cross-platform and native mobile applications.
+
+### Cross-Platform Frameworks
+- **Flutter** – UI toolkit for building natively compiled applications from a single codebase  
+- **React Native** – Framework for building native mobile apps using React  
+
+### Mobile Programming Languages
+- **Dart** – Primary language for Flutter development  
+- **Swift** – Native language for iOS development  
+- **Kotlin / Java** – Languages for native Android development  
+
+### Native Platforms
+- **iOS** – Apple mobile platform  
+- **Android** – Google mobile platform  
 
 ---
 
